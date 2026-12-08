@@ -2333,26 +2333,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@unocss/autocomplete@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/autocomplete@npm:66.13.1"
+"@unocss/autocomplete@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/autocomplete@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
     fzf: "npm:^0.5.2"
-  checksum: 10c0/aa3c7f401a424309840b5fc301328ffa41fd3106a67980c1fdb1e22973ef47425dd1dd5692cfca2c523ed1f4eb371007735b31b84464f010691e1f034edc66bd
+  checksum: 10c0/56893f8b283191ca0dc3f8be99db6599f3ac8b3031f63cdfdaf06f7febd32b4daf5fca3c0fd3639ddb46270b23001ae886189d92f4f1b17da96d22e715f13475
   languageName: node
   linkType: hard
 
-"@unocss/cli@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/cli@npm:66.13.1"
+"@unocss/cli@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/cli@npm:66.14.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
-    "@unocss/config": "npm:66.13.1"
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/preset-wind3": "npm:66.13.1"
-    "@unocss/preset-wind4": "npm:66.13.1"
-    "@unocss/transformer-directives": "npm:66.13.1"
+    "@unocss/config": "npm:66.14.0"
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/preset-wind3": "npm:66.14.0"
+    "@unocss/preset-wind4": "npm:66.14.0"
+    "@unocss/transformer-directives": "npm:66.14.0"
     cac: "npm:^7.1.1"
     chokidar: "npm:^5.0.0"
     colorette: "npm:^2.0.20"
@@ -2364,51 +2364,51 @@ __metadata:
     unplugin-utils: "npm:^0.3.2"
   bin:
     unocss: ./bin/unocss.mjs
-  checksum: 10c0/6201ac718365319642ce926e4b5506b467edea513597701b95777caaa474bc5e2742d17203c27cce728da84ca091789f25b3f7f9417f5429e7d555a925d0fe04
+  checksum: 10c0/cd6770fb06f5c7c6723f4e67d963cef8618d3625e3306ade00d4bdd43a139c15993aa839828ba834033901ab05ce77a78de508d0c5b70d9cfd750a81fddc47f9
   languageName: node
   linkType: hard
 
-"@unocss/config@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/config@npm:66.13.1"
+"@unocss/config@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/config@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
     colorette: "npm:^2.0.20"
     consola: "npm:^3.4.2"
     unconfig: "npm:^7.5.0"
-  checksum: 10c0/e32b15598ed4f8921ecc377b4007fa623b872f8db9a34593bfcbf5d04de4d5612163796c70e79b65698e1657ab288d915b9ed06882a47ae85432dc259ced66a3
+  checksum: 10c0/fd5b27bff77b698fcd688e91307e52e0ccff25a5fc614c8703847aafdbb03b2ee7b1dea1d1dc5f9b5e1ad0c24ce615e215afe1b9d10b99175c85ffd1dbd2ca17
   languageName: node
   linkType: hard
 
-"@unocss/core@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/core@npm:66.13.1"
+"@unocss/core@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/core@npm:66.14.0"
   dependencies:
     magic-string: "npm:^1.4.5"
     unconfig: "npm:^7.5.0"
-  checksum: 10c0/7f57d528be15a7e5a3524b095ce763328b98ca0f58692c0f11c8283a4f3dfc9ccaa5d3e5bf3f25f35d87f0b49b6de0a2067e48958d64ff9314cb7596350ec9c5
+  checksum: 10c0/77632f8f781d221776cf3f159a19d2749d3faa2d00bf0f8469a64a79e5309704391902d150883a4292c592ced1d482ac9bf94086a547b2e665bea527a9877621
   languageName: node
   linkType: hard
 
-"@unocss/extractor-arbitrary-variants@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/extractor-arbitrary-variants@npm:66.13.1"
+"@unocss/extractor-arbitrary-variants@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/extractor-arbitrary-variants@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-  checksum: 10c0/b7c7985cddbc87ebcb519bd3efc3379c7a4cff747048baaef4fdaa4d32f97d20daef847f3788576b26142ac5df3b6d4ec256fa11dd1868a6c81faa779d5ad80c
+    "@unocss/core": "npm:66.14.0"
+  checksum: 10c0/0fa1cdc7669cf1ff0795ebce2f332d0b2810bd91bbfa62e712d1f3503c285a82d7338d955c862e919f67163d3f5a353a824fffa9e1063630d43b8ba864b6c494
   languageName: node
   linkType: hard
 
-"@unocss/inspector@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/inspector@npm:66.13.1"
+"@unocss/inspector@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/inspector@npm:66.14.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
-    "@unocss/autocomplete": "npm:66.13.1"
-    "@unocss/config": "npm:66.13.1"
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/preset-mini": "npm:66.13.1"
-    "@unocss/rule-utils": "npm:66.13.1"
+    "@unocss/autocomplete": "npm:66.14.0"
+    "@unocss/config": "npm:66.14.0"
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/preset-mini": "npm:66.14.0"
+    "@unocss/rule-utils": "npm:66.14.0"
     devframe: "npm:1.2.6"
     magic-string: "npm:^1.4.5"
     tinyglobby: "npm:^0.2.17"
@@ -2418,120 +2418,120 @@ __metadata:
   peerDependenciesMeta:
     vite:
       optional: true
-  checksum: 10c0/04eb225c0de788ea0862666d39201df996b021c9e30b53e752c6bac9c9a1c5814712d6199b7a72aebddfd281be8b844afba508de5b52e1b9dc25506f9691a545
+  checksum: 10c0/c70932bd729780b60325b4e68b99967d063934de05e3d344ac31938dbc17b58e613b202db34aa306f043f0dc7aae583a6fe7a94cb5ae68c3be99b63b4447dd36
   languageName: node
   linkType: hard
 
-"@unocss/preset-attributify@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-attributify@npm:66.13.1"
+"@unocss/preset-attributify@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-attributify@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-  checksum: 10c0/d482ce2d966325f01fac422cc9bed320a3d8b3f39bae2f5064e7ad3756156f8239b61b287718862e1c788ab756e0f33a1641fcfd149913732624ea6bc968f78d
+    "@unocss/core": "npm:66.14.0"
+  checksum: 10c0/1cd795530afab807f2fb391cbbe9a54acc16ab49638eebb3f1e147dc7067b6c70bd0d02b060edbc07137ea995ba656b8063ff99bef8028d9c54af613b4e752fd
   languageName: node
   linkType: hard
 
-"@unocss/preset-icons@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-icons@npm:66.13.1"
+"@unocss/preset-icons@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-icons@npm:66.14.0"
   dependencies:
     "@iconify/types": "npm:^2.0.0"
     "@iconify/utils": "npm:^3.1.7"
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
     ofetch: "npm:^1.5.1"
-  checksum: 10c0/d389a5359394977cd609d5fdb77392116b4ddb8c1ca4aeda90bd82aa103080ac141a8e3cf3ad98a7dcbba16eec3f8ec9646c0c02fda70c905757d59945275068
+  checksum: 10c0/d53e1e2b530957e6014f68ccfabb9fe102ad7c65ebc4ace7feda02bd9acb166cf1993fff014dd6037c6919504ec4c1ebe39106dfb9f29a974dc894713af00518
   languageName: node
   linkType: hard
 
-"@unocss/preset-mini@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-mini@npm:66.13.1"
+"@unocss/preset-mini@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-mini@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/extractor-arbitrary-variants": "npm:66.13.1"
-    "@unocss/rule-utils": "npm:66.13.1"
-  checksum: 10c0/5b8ad50c71f339935836c6c1f741b345422959549f6e1e68638224e740f6d92f3f866d401da3ecf0673f2d149cf900c089a34531542777d7b19c7abf2d90729e
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/extractor-arbitrary-variants": "npm:66.14.0"
+    "@unocss/rule-utils": "npm:66.14.0"
+  checksum: 10c0/15be7f98b7461b55a4eced28a648580029f4db45d7ddb494aaa90f215811a35472325c7dc048d8e1405bfaa2d879de59fc802251b2da5ca9a4c544480ff2f911
   languageName: node
   linkType: hard
 
-"@unocss/preset-tagify@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-tagify@npm:66.13.1"
+"@unocss/preset-tagify@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-tagify@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-  checksum: 10c0/4cb087dc4454c634ee008bd3a05543177df8b382458dec2c287a98e540af1c21e2a7e933cf3b5d694d3ead3656fba1d182c9e96d6031860d8d8e1a3a5fe010ee
+    "@unocss/core": "npm:66.14.0"
+  checksum: 10c0/3de2faa249dbdff8bf5cef9781a5c56c2faddaf5c58201f9c556de49ba1f93007a56262c7f8b81baea4f724880283e5b45382f3d54c7903a8b7348dfe29e5393
   languageName: node
   linkType: hard
 
-"@unocss/preset-typography@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-typography@npm:66.13.1"
+"@unocss/preset-typography@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-typography@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/rule-utils": "npm:66.13.1"
-  checksum: 10c0/f3fa18d2844b4642ae65c45300fc958c27378dac790247e3eb4932a9c12fb94d83856d135555618e52e7ef00a86c4bbea02641ad9cb132423026f71bd92e8c69
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/rule-utils": "npm:66.14.0"
+  checksum: 10c0/a20874813857547c31fbe0fe91a04b69cc370bdbe81de858dba978f5f4d85b970c13148ce8657f48dccbb1dfb53afa788141f91086e5ce1f75130ed2335e675d
   languageName: node
   linkType: hard
 
-"@unocss/preset-uno@npm:66.13.1, @unocss/preset-uno@npm:^66.11.0":
-  version: 66.13.1
-  resolution: "@unocss/preset-uno@npm:66.13.1"
+"@unocss/preset-uno@npm:66.14.0, @unocss/preset-uno@npm:^66.11.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-uno@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/preset-wind3": "npm:66.13.1"
-  checksum: 10c0/4ff16840fe66a9e61ff89fe2ed86705421cedd500577807c2a2a6e7e9216cd5f1b04250c1a8b6dd29c77edf50c38e6d0247d9890b2c6814c6c79899071e25858
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/preset-wind3": "npm:66.14.0"
+  checksum: 10c0/84e6359291391ea990d8518795ea38590dc6bfc6fed833317f3b399dfb29ef78283ceae377740e9331166b207dd93cff02059f9788201f369d4f8d2cc68db40b
   languageName: node
   linkType: hard
 
-"@unocss/preset-web-fonts@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-web-fonts@npm:66.13.1"
+"@unocss/preset-web-fonts@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-web-fonts@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
     ofetch: "npm:^1.5.1"
-  checksum: 10c0/2611b81b2a92c45abf98ae5b6feea259172327e1980e7f5e8634bf3b4623d84c91bc1a82ad2b5e4e0e7bd9be2dd8adb7ca0de9f297c4db347ffa3fafa11faf19
+  checksum: 10c0/1efa364a871d0f45284cc6b8bfdbfeb7a7b4c142bf092e4ecf919089e2597b36bb406ee396dccf21eadeb2dbe038ba06b605d73c6d7cd87c7866da2720e490f4
   languageName: node
   linkType: hard
 
-"@unocss/preset-wind3@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-wind3@npm:66.13.1"
+"@unocss/preset-wind3@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-wind3@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/preset-mini": "npm:66.13.1"
-    "@unocss/rule-utils": "npm:66.13.1"
-  checksum: 10c0/bc58c24359e80eb83b2df1142eb1b638089b21448d6daa95bdfbd4dd2516252a35d79e1158feb436d8738e191f1ae717a6387628aece9f436bd8e27b4d5fcedd
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/preset-mini": "npm:66.14.0"
+    "@unocss/rule-utils": "npm:66.14.0"
+  checksum: 10c0/8b29554be39669759c6b03f7fa7f917e549d237de3001aa9d168c00f42a188add6c15a47f5d753e9f4ec6adcaa94d802876f49a28af75a7a10cfa9db7cc4b661
   languageName: node
   linkType: hard
 
-"@unocss/preset-wind4@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-wind4@npm:66.13.1"
+"@unocss/preset-wind4@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-wind4@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/extractor-arbitrary-variants": "npm:66.13.1"
-    "@unocss/rule-utils": "npm:66.13.1"
-  checksum: 10c0/75ccf777f586036eac3e2f00e482ab64a85cce8714205f9d9cb0cd5c5f5c5b508b2e51ec8db53450c44f3af127b1dc6cce4a02b875fc493e43bf4fd1bfc4af98
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/extractor-arbitrary-variants": "npm:66.14.0"
+    "@unocss/rule-utils": "npm:66.14.0"
+  checksum: 10c0/1c93a21806093beecb198d90923aa032b4394e2eaf9574a5b982d6c9a49af1b2eca2486de245aa777cd0962c81438ca3173b07b4a2107300ec615079b9aff302
   languageName: node
   linkType: hard
 
-"@unocss/preset-wind@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/preset-wind@npm:66.13.1"
+"@unocss/preset-wind@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/preset-wind@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/preset-wind3": "npm:66.13.1"
-  checksum: 10c0/d943c7d0431a0dc8e540de3230ab92f6cb15b610d776392c4225c0b2028285b2ce05662cf27ee9eda5f49c14196f5b2a438618f71fd09cdb0ede061d08581e49
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/preset-wind3": "npm:66.14.0"
+  checksum: 10c0/e9931c1e891d27c2a8b623ddf7251a4c0b9859ec30f5163b2a7ace610f712df8fcf20a411f6e5ba9701a6d14827013fdec385f0eae379b95a32141e7ba24ad2f
   languageName: node
   linkType: hard
 
-"@unocss/rollup@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/rollup@npm:66.13.1"
+"@unocss/rollup@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/rollup@npm:66.14.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
-    "@unocss/config": "npm:66.13.1"
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/config": "npm:66.14.0"
+    "@unocss/core": "npm:66.14.0"
     chokidar: "npm:^5.0.0"
     magic-string: "npm:^1.4.5"
     pathe: "npm:^2.0.3"
@@ -2545,70 +2545,70 @@ __metadata:
       optional: true
     rollup:
       optional: true
-  checksum: 10c0/c63ee5ac5144cd9619fa9fe6f736712850a6c9e30e3ad53aa1eea13be8ce2f503dcefba635e058bddf94ebae4c8eea1c54dd57d69af4624b473e01537dec155b
+  checksum: 10c0/5e38e54f8ed656b36611c3c6d654b8a0df223c913e6598c5e72d0f251c9d1a1ee61700ae08e7c3eef9cf49f24b2a9ef2780315b34b3f3fc1e20d625379d3f3e9
   languageName: node
   linkType: hard
 
-"@unocss/rule-utils@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/rule-utils@npm:66.13.1"
+"@unocss/rule-utils@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/rule-utils@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
     magic-string: "npm:^1.4.5"
-  checksum: 10c0/749676fce914db1b1f5f2f6c1d319477dc2f47dfc14e4ede5be75b8784ab42791518543577b4cd44bf0096ae8c5aa28f512609254853a51b510503286fc8dded
+  checksum: 10c0/305cc85653f19b64cb86ff6be58371b5739fe264cb25b9768784109a34df3c9f28b939d9dc3a9a1b1308e31a0a9b82d81a95738b39876bb4819bc076ae45376b
   languageName: node
   linkType: hard
 
-"@unocss/transformer-attributify-jsx@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/transformer-attributify-jsx@npm:66.13.1"
+"@unocss/transformer-attributify-jsx@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/transformer-attributify-jsx@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
     magic-string: "npm:^1.4.5"
     oxc-parser: "npm:^0.153.0"
     oxc-walker: "npm:^1.1.1"
-  checksum: 10c0/225936e589c981023df8b5d73a9389ea780e2baa9ed5d63741bdbff5c74837cf14c7d9be272fe67cc867f3bd5432e7e7189f4ced6d4ab3efce50bd93784238cb
+  checksum: 10c0/c626bc83148733e83b728a6a39094b252bf320d0ee10a4bcb969eb40aee6d4f6b1fd1f0b26115bf40a13ee7ccdaff1f115cb0492fa472d3a6c099ef66e535cc0
   languageName: node
   linkType: hard
 
-"@unocss/transformer-compile-class@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/transformer-compile-class@npm:66.13.1"
+"@unocss/transformer-compile-class@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/transformer-compile-class@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-  checksum: 10c0/f364766458d9ab318c23ab99b9d4ff290ac8301a416ef3f7f88b9568c7c17bc3987680864a4d44d61705c50ec87a0543bfc007989ee2fee09bd9c3679b7d86ae
+    "@unocss/core": "npm:66.14.0"
+  checksum: 10c0/defaa7833d089e1aa4c62a42a0420f9ef2dc98edb7ed874fefaa6d97de3004ab69b3906f9dfa2370ad57136a904d6acb8c8ad4f989600a4448fa55818ae7b507
   languageName: node
   linkType: hard
 
-"@unocss/transformer-directives@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/transformer-directives@npm:66.13.1"
+"@unocss/transformer-directives@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/transformer-directives@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/rule-utils": "npm:66.13.1"
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/rule-utils": "npm:66.14.0"
     css-tree: "npm:^3.2.1"
     magic-string: "npm:^1.4.5"
-  checksum: 10c0/4605b5a64308c32b88cfd6a0165ba76642116c2741742e5e37a06db64009551057685532f6e15d7edc241633875c59bc5646d8e425987c33c9aa9d6f9f645abc
+  checksum: 10c0/fc0733151d0c5a62f59bc358209d59a681f11e5809d948055bf4acf7a90e2ccff36cd1c00f96bb995b3930a76bb9cb44b0d9c6806723a8ff94f0d5b742f5b228
   languageName: node
   linkType: hard
 
-"@unocss/transformer-variant-group@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/transformer-variant-group@npm:66.13.1"
+"@unocss/transformer-variant-group@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/transformer-variant-group@npm:66.14.0"
   dependencies:
-    "@unocss/core": "npm:66.13.1"
-  checksum: 10c0/b6c221141d770964afdb29a28a8dfb35b535f3c4652c8f618fdee3bcb53d49c2c3cd52d88403af86b6d30707e5a464a91d37ad0d3eef11775dcce1ada63b28cd
+    "@unocss/core": "npm:66.14.0"
+  checksum: 10c0/73fdb3b579cc27b1ba092640775a7c841bbead1680f3493c9f3f4c848beef3db425d1295b30d9c315319901957640e3530714a759ca896c1a1e14cfa759572f2
   languageName: node
   linkType: hard
 
-"@unocss/vite@npm:66.13.1":
-  version: 66.13.1
-  resolution: "@unocss/vite@npm:66.13.1"
+"@unocss/vite@npm:66.14.0":
+  version: 66.14.0
+  resolution: "@unocss/vite@npm:66.14.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
-    "@unocss/config": "npm:66.13.1"
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/inspector": "npm:66.13.1"
+    "@unocss/config": "npm:66.14.0"
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/inspector": "npm:66.14.0"
     chokidar: "npm:^5.0.0"
     magic-string: "npm:^1.4.5"
     pathe: "npm:^2.0.3"
@@ -2616,7 +2616,7 @@ __metadata:
     unplugin-utils: "npm:^0.3.2"
   peerDependencies:
     vite: ^5.0.0-0 || ^6.0.0-0 || ^7.0.0-0 || ^8.0.0-0
-  checksum: 10c0/5e030cda1fd7d205ebd3cd88e53a764ecbdec9248759ed2eb4139a3a010ba1c55ee4f4148c7c9d54db16032ff9d0997b63d779fa21b904ea38829d4930dc12c5
+  checksum: 10c0/4a47974b12d9511e420c23d0b2b7261129718f5a2df591dfacfd03bf651d184d7b91eea7d8c7d1c54cc8f75e22f683566aba3b5a8406a14a46057c7277115cd9
   languageName: node
   linkType: hard
 
@@ -9780,31 +9780,31 @@ __metadata:
   linkType: hard
 
 "unocss@npm:^66.11.0":
-  version: 66.13.1
-  resolution: "unocss@npm:66.13.1"
+  version: 66.14.0
+  resolution: "unocss@npm:66.14.0"
   dependencies:
-    "@unocss/cli": "npm:66.13.1"
-    "@unocss/core": "npm:66.13.1"
-    "@unocss/preset-attributify": "npm:66.13.1"
-    "@unocss/preset-icons": "npm:66.13.1"
-    "@unocss/preset-mini": "npm:66.13.1"
-    "@unocss/preset-tagify": "npm:66.13.1"
-    "@unocss/preset-typography": "npm:66.13.1"
-    "@unocss/preset-uno": "npm:66.13.1"
-    "@unocss/preset-web-fonts": "npm:66.13.1"
-    "@unocss/preset-wind": "npm:66.13.1"
-    "@unocss/preset-wind3": "npm:66.13.1"
-    "@unocss/preset-wind4": "npm:66.13.1"
-    "@unocss/rollup": "npm:66.13.1"
-    "@unocss/transformer-attributify-jsx": "npm:66.13.1"
-    "@unocss/transformer-compile-class": "npm:66.13.1"
-    "@unocss/transformer-directives": "npm:66.13.1"
-    "@unocss/transformer-variant-group": "npm:66.13.1"
-    "@unocss/vite": "npm:66.13.1"
+    "@unocss/cli": "npm:66.14.0"
+    "@unocss/core": "npm:66.14.0"
+    "@unocss/preset-attributify": "npm:66.14.0"
+    "@unocss/preset-icons": "npm:66.14.0"
+    "@unocss/preset-mini": "npm:66.14.0"
+    "@unocss/preset-tagify": "npm:66.14.0"
+    "@unocss/preset-typography": "npm:66.14.0"
+    "@unocss/preset-uno": "npm:66.14.0"
+    "@unocss/preset-web-fonts": "npm:66.14.0"
+    "@unocss/preset-wind": "npm:66.14.0"
+    "@unocss/preset-wind3": "npm:66.14.0"
+    "@unocss/preset-wind4": "npm:66.14.0"
+    "@unocss/rollup": "npm:66.14.0"
+    "@unocss/transformer-attributify-jsx": "npm:66.14.0"
+    "@unocss/transformer-compile-class": "npm:66.14.0"
+    "@unocss/transformer-directives": "npm:66.14.0"
+    "@unocss/transformer-variant-group": "npm:66.14.0"
+    "@unocss/vite": "npm:66.14.0"
   peerDependencies:
-    "@unocss/astro": 66.13.1
-    "@unocss/postcss": 66.13.1
-    "@unocss/webpack": 66.13.1
+    "@unocss/astro": 66.14.0
+    "@unocss/postcss": 66.14.0
+    "@unocss/webpack": 66.14.0
   peerDependenciesMeta:
     "@unocss/astro":
       optional: true
@@ -9812,7 +9812,7 @@ __metadata:
       optional: true
     "@unocss/webpack":
       optional: true
-  checksum: 10c0/703104fdf50a6efbbbaa399acb476704e489c410a607e128c9b4d878786fb48fa58fcf46853675a4b5a4eed2f9477098f5e7c3b452affdf555055a242f12f3d2
+  checksum: 10c0/7ff203716ea42b0264255829933e36d67d1a12c99a018e806922c8af77ebdd3a8399577cf2efbcdfd9f925e2cbc6d90b17e988dcd41be1fe26488dd672b713d4
   languageName: node
   linkType: hard
 
